@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-label="QR Code Generator">
+        <h1>QR Code Generator</h1>
+        <p class="subtitle">Enter text or a URL and generate a downloadable QR code.</p>
+
+        <label for="qr-input" class="input-label">Text or URL</label>
+        <input
+          id="qr-input"
+          type="text"
+          placeholder="https://example.com or any text"
+          autocomplete="off"
+        />
+
+        <div class="actions">
+          <button id="generate-btn" type="button">Generate QR</button>
+          <button id="download-btn" type="button" disabled>Download PNG</button>
+          <button id="clear-btn" type="button" class="secondary">Clear</button>
+        </div>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+
+        <div class="qr-wrapper">
+          <div id="qr-code" class="qr-code" aria-label="Generated QR code"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
